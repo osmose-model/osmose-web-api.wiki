@@ -3,7 +3,7 @@ This page contains documentation and notes about the [OSMOSE](http://osmose-mode
 # Maximum annual ingestion rate
 Currently, in all OSMOSE applications, the maximum annual ingestion rate (Q/B) of all focal functional groups is set to 3.5 g of food per g of individual and per year for all focal functional groups. This is obviously open to criticism (especially from researchers like Daniel Pauly and Deng Palomares!). Therefore, the bridge between FishBase/SeaLifeBase and OSMOSE should provide the user with estimates of maximum annual ingestion rate (Q/B) for the different focal functional groups represented in his/her OSMOSE model. 
 
-# Functional Groups vs Individual Species
+# On the terminology of functional groups
 Functional groups rather than individual species are considered in OSMOSE. Species of a given functional group exhibit similar life history traits, body size ranges, diets and exploitation patterns. Some individual species constitute their own group, as they are emblematic to the modeled ecosystem and of high economic importance.
 Typically, one distinguishes between: (1) “high trophic level functional groups” or "HTL groups", which are explicitly considered in OSMOSE; and (2) “low trophic level groups” or "LTL groups", which are implicitly considered in OSMOSE and simply serve as potential food source (e.g., phytoplankton and zooplankton groups, low-trophic level benthic groups).
 Currently, a new paradigm is being introduced in the OSMOSE modeling approach. This new paradigm distinguishes between: (1) “focal functional groups”, which are explicitly considered in OSMOSE; and (2) “background functional groups”, which are implicitly considered in OSMOSE and simply serve as potential food source;
