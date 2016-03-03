@@ -1,6 +1,6 @@
 This page contains documentation and notes about the [OSMOSE](http://osmose-model.org) model. 
 
-# Ingestion Rate
+# Maximum ingestion Rate
 Currently, in all OSMOSE applications, the maximum annual ingestion rate (Q/B) of all focal functional groups is set to 3.5 g of food per g of individual and per year for all focal functional groups. This is obviously open to criticism (especially from researchers like Daniel Pauly and Deng Palomares!). Therefore, the bridge between FishBase/SeaLifeBase and OSMOSE should provide the user with estimates of maximum annual ingestion rate (Q/B) for the different focal functional groups represented in his/her OSMOSE model. 
 
 # Functional Groups vs Individual Species
