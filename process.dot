@@ -1,0 +1,68 @@
+digraph G {
+  compound=true;
+  fontname="bold";
+  rankdir=TB;
+  subgraph cluster0 {
+    "gomexsi_github" [ label = "github.com/gomexsi/interaction-data" ];
+    "gomexsi_web" [ label ="gomexsi.tamucc.edu" ];
+    "jim" [label = "jim@gomexsi"];
+    "jim" -> "gomexsi_github" [label = "update"];
+    label = "GoMexSI";
+    color = "green";
+  }
+  subgraph cluster1 {
+    "skit" [label = "skit@fishbase"];
+    "import_script" [label = "mysql script\n(to be published)"];
+    "fishbase_table" [label = "fishbase table for gomexsi"];
+    "fishbase_gomexsi_tool" [label = "fishbase tool webpage\nfor gomexsi"];
+    "name_report" [ label = "name report" ];
+    "fishbase_diet_pages" [label = "species diet pages"]; 
+    "skit" -> "jim" [label = "email name report"]
+    "skit" -> "import_script" [label = "run"];
+    "import_script" -> "gomexsi_github" [label = "import"];
+    "import_script" -> "fishbase_table" [label = "update"];
+    "skit" -> "name matcher" [label = "triggers"];
+    "name matcher" -> "name_report" [label = "generates"];
+    "skit" -> "name_report" [label = "gets"];
+    "fishbase_gomexsi_tool" -> "fishbase_table" [label = "uses"];
+    "fishbase_diet_pages" -> "fishbase_table" [label = "includes"];
+    label = "Fishbase";
+    color = "red";
+  }
+
+  subgraph cluster2 {
+    "globi_api" [ label = "GloBI API"];
+    "globi" [ label = "GloBI"];
+    "globi" -> "GloBI name report" [ label = "publishes"];
+    "globi_api" -> "globi";
+    "globi" -> "data archives" [ label = "publishes"];
+    label = "GloBI";
+    color = "blue";
+  }
+
+  subgraph cluster3 {
+    "fb-osmose-bridge" [ label = "Fishbase Osmose Bridge"];  
+    "fb-osmose-bridge" -> "mapping.csv" [label = "read"];
+    label = "Osmose Config Tool";
+    color = "yellow";
+  }
+
+  subgraph cluster4 {
+    "scott@ropensci" -> "fishbaseapi" [label = "updates"];
+    "fishbaseapi" [ label = "fishbase.ropensci.org"];
+    label = "rOpenSci";
+    color = "purple";
+  }
+
+  "skit" -> "scott@ropensci" [label = "send fishbase db dump"];
+  "fb-osmose-bridge" -> "fishbaseapi" [label = "search traits"];
+  "arnaud@miami.edu" -> "fb-osmose-bridge" [label = "get osmose configuration"];
+  "arnaud@miami.edu" -> "osmose simulator" [label = "run simulation"];
+
+  "globi" -> "gomexsi_github" [ label = "ingests"];
+  "gomexsi_web" -> "globi_api" [label = "search interactions"];
+  "gomexsi_web" -> "globi_api" [label = "get name suggestions"];
+  "gomexsi_web" -> "globi_api" [label = "get external links for names\n (e.g. eol, worms, itis)"];
+
+  "jim" -> "GloBI name report" [label = "read"];
+}
