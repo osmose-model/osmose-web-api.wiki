@@ -4,8 +4,8 @@ Please see the project [readme](../blob/master/README.md) for context and usage.
 
 This wiki is used to keep pointers to things like fishbase schema documentation and osmose simulation details.
 
-## Bridges Process (click for full image)
+## Process 
 
-The diagram / scheme below attempts to describe the connections between GoMexSI, Fishbase, [[OSMOSE]] and related systems.
+The diagram / scheme below (click for full image) attempts to describe the connections between GoMexSI, Fishbase, [[OSMOSE]] and related systems.
 
 [[[process.dot.png]]](https://github.com/jhpoelen/fb-osmose-bridge/wiki/process.dot.png)
