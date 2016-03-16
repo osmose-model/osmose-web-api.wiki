@@ -4,12 +4,14 @@ For now, Fishbase and Sealifebase are targeted as sources for trait information.
 
 One of the tangible outcomes of this project is that we enhanced publicly available documentation for (parts of) the fishbase schema and shared this with the rOpenSci fishbase api project (see [discussion](https://github.com/jhpoelen/fb-osmose-bridge/issues/27)).
 
-At time of writing, the following tables now have "human readable" descriptions:
+At time of writing (2016-03-16), the following tables now have "human readable" descriptions:
 
-* [popgrowth](https://fishbase.ropensci.org/docs/popgrowth)
-* [poplw](https://fishbase.ropensci.org/docs/poplw)
-* [popchar](https://fishbase.ropensci.org/docs/poplw)
-* [popqb](https://fishbase.ropensci.org/docs/popqb)
-* [fecundity](https://fishbase.ropensci.org/docs/fecundity)
-* [spawning](https://fishbase.ropensci.org/docs/spawning)
-* [maturity](https://fishbase.ropensci.org/docs/maturity)
+table name | link to json 
+--- | ---
+popgrowth | [popgrowth](https://fishbase.ropensci.org/docs/popgrowth/)
+poplw | [poplw](https://fishbase.ropensci.org/docs/poplw/)
+popchar | [popchar](https://fishbase.ropensci.org/docs/poplw/)
+popqb | [popqb](https://fishbase.ropensci.org/docs/popqb/)
+fecundity | [fecundity](https://fishbase.ropensci.org/docs/fecundity/)
+spawning | [spawning](https://fishbase.ropensci.org/docs/spawning/)
+maturity | [maturity](https://fishbase.ropensci.org/docs/maturity/)
