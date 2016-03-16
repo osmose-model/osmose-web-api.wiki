@@ -10,7 +10,7 @@ table name | link to json
 --- | ---
 popgrowth | [popgrowth](https://fishbase.ropensci.org/docs/popgrowth/)
 poplw | [poplw](https://fishbase.ropensci.org/docs/poplw/)
-popchar | [popchar](https://fishbase.ropensci.org/docs/poplw/)
+popchar | [popchar](https://fishbase.ropensci.org/docs/popchar/)
 popqb | [popqb](https://fishbase.ropensci.org/docs/popqb/)
 fecundity | [fecundity](https://fishbase.ropensci.org/docs/fecundity/)
 spawning | [spawning](https://fishbase.ropensci.org/docs/spawning/)
