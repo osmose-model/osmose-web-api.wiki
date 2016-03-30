@@ -1,4 +1,4 @@
-The purpose of this project is to extract available marine life traits (e.g. fish, marine mammals) to help efficiently create a ecologically inspired OSMOSE simulation configuration.
+The purpose of this project is to extract available marine life traits (e.g. fish, marine mammals) to help efficiently create an ecologically inspired OSMOSE simulation configuration.
 
 For now, Fishbase and Sealifebase are targeted as sources for trait information. To access this data, [rOpenSci's fishbaseapi](https://github.com/ropensci/fishbaseapi). 
 
